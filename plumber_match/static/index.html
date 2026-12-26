@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ביטוח לדוגמה: עזרה בתקלות מים</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>ביטוח לדוגמה</h1>
+    <button id="new-chat" type="button" hidden>שיחה חדשה</button>
+    <p class="demo">הדגמה לימודית. החברה, הלקוחות והשרברבים בדויים.</p>
+  </header>
+
+  <main>
+    <form id="sign-in" class="panel" hidden>
+      <h2>יש תקלת מים בבית?</h2>
+      <p>נעזור להבין מה לעשות עכשיו, ונמצא שרברב שמתאים לבעיה.</p>
+      <label for="code">קוד לקוח</label>
+      <input id="code" name="code" autocomplete="off" required maxlength="40" dir="ltr">
+      <p class="hint">להדגמה: <bdi>demo-1001</bdi> (שרברב בהסדר), <bdi>demo-1002</bdi> (פרטי עם החזר), <bdi>demo-1003</bdi> (בחירה), <bdi>demo-1004</bdi> (בחירה, ההחזר לא רשום), <bdi>demo-1005</bdi> (לא ידוע), <bdi>demo-1006</bdi> (החברה משלמת חלק), <bdi>demo-1007</bdi> (החלק לא רשום)</p>
+      <button type="submit">כניסה</button>
+      <p class="problem" role="alert"></p>
+    </form>
+
+    <section id="chat" hidden>
+      <div id="log" role="log" aria-live="polite" aria-label="השיחה"></div>
+      <form id="composer">
+        <label for="text" class="hidden-label">ההודעה שלך</label>
+        <textarea id="text" rows="2" maxlength="2000" placeholder="מה קרה, ואיפה בבית?"></textarea>
+        <p id="chosen" hidden><span id="chosen-text"></span> <button id="drop-photos" type="button">הסרה</button></p>
+        <div class="actions">
+          <input id="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+          <label class="file" for="photos">תמונות</label>
+          <input id="policy" type="file" accept=".pdf,.txt,.jpg,.jpeg,.png">
+          <label class="file" for="policy">פוליסה</label>
+          <button id="send" type="submit">שליחה</button>
+        </div>
+        <p class="hint">אפשר לצלם את הבעיה, את מד המים או את חשבון המים. תמונות נשמרות עם השיחה, והפוליסה נקראת ולא נשמרת. כדאי להסתיר פרטים אישיים.</p>
+      </form>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

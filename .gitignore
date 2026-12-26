@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+reports/
+evals/results/
+
+# קבצים אישיים: פוליסות ורשימות שנשמרו מהאתר
+private/
+*.pdf
+*.xlsx
+*.jpg
+*.jpeg
+*.png
+/*.txt
+!requirements*.txt
+
+# התמונות בהערכה צוירו בקוד ואינן של לקוחות
+!evals/photos/*.jpg
+!docs/*.png

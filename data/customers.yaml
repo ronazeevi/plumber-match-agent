@@ -1,0 +1,14 @@
+# לקוחות בדויים להדגמה, כל אחד עם פוליסה מסוג אחר.
+# track: arrangement = רק שרברב בהסדר. private = כל שרברב, משלמים ומגישים חשבונית.
+#        choice = הלקוח בוחר בין השניים בכל מקרה. unknown = לא ידוע לנו.
+# copay_ils: כמה הלקוח משלם על ביקור של שרברב בהסדר. null = לא רשום.
+# partial: החברה מציעה גם שרברבים מחוץ להסדר ומשלמת חלק. null = לא בפוליסה.
+#          clause = מה כתוב, insurer_percent = כמה אחוזים החברה משלמת. null = לא רשום.
+# refund: מה כתוב בפוליסה על ההחזר לשרברב פרטי. null = לא רשום.
+- {code: demo-1001, city: חיפה, district: חיפה, policy: {track: arrangement, copay_ils: 200, refund: null, partial: null}}
+- {code: demo-1002, city: רמת גן, district: תל אביב, policy: {track: private, copay_ils: null, refund: "החזר של 80% מהחשבונית, עד 1,500 שקלים לאירוע", partial: null}}
+- {code: demo-1003, city: באר שבע, district: הדרום, policy: {track: choice, copay_ils: 250, refund: "החזר עד 500 שקלים לביקור, לפי חשבונית", partial: null}}
+- {code: demo-1004, city: ירושלים, district: ירושלים, policy: {track: choice, copay_ils: 200, refund: null, partial: null}}
+- {code: demo-1005, city: פתח תקווה, district: המרכז, policy: {track: unknown, copay_ils: null, refund: null, partial: null}}
+- {code: demo-1006, city: אשקלון, district: הדרום, policy: {track: arrangement, copay_ils: 250, refund: null, partial: {clause: "החברה תישא ב-60% ממחיר הביקור של שרברב מחוץ להסדר שהציעה", insurer_percent: 60}}}
+- {code: demo-1007, city: ירושלים, district: ירושלים, policy: {track: arrangement, copay_ils: 200, refund: null, partial: {clause: null, insurer_percent: null}}}

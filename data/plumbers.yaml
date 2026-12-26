@@ -1,0 +1,35 @@
+# שרברבים בדויים: 20 בהסדר עם חברת ביטוח בדויה, 6 פרטיים, ו-3 שהחברה מציעה מחוץ להסדר.
+# hours: שעות עבודה בימים ראשון עד חמישי, או 24/7.
+# busy_minutes: כמה זמן מרגע יצירת המסד השרברב עדיין בביקור (0 = פנוי).
+# track: arrangement = בהסדר. partial = מחוץ להסדר, החברה מציעה ומשלמת חלק. private = פרטי, הלקוח משלם ומגיש חשבונית.
+# full_price: המחיר המלא לביקור בשקלים. null בהסדר, כי שם הלקוח משלם סכום קבוע לפי הפוליסה.
+
+- {id: p01, name: אבי לדוגמה, districts: [חיפה, הצפון], specialties: [leak_detection, pipe_repair], skills: "מצלמה תרמית ומד לחות", rating: 4.6, raters: 41, hours: "07:00-19:00", busy_minutes: 0, track: arrangement, full_price: null}
+- {id: p02, name: בני לדוגמה, districts: [חיפה], specialties: [fixture_repair], skills: "החלפת אסלות, ניאגרות וברזים", rating: 4.9, raters: 63, hours: "08:00-17:00", busy_minutes: 0, track: arrangement, full_price: null}
+- {id: p03, name: גלית לדוגמה, districts: [חיפה], specialties: [leak_detection], skills: "בדיקת לחץ ומצלמה תרמית", rating: 4.8, raters: 29, hours: "08:00-18:00", busy_minutes: 180, track: arrangement, full_price: null}
+- {id: p04, name: דורון לדוגמה, districts: [חיפה, הצפון], specialties: [drain_clearing, pipe_repair], skills: "מכונת לחץ וצילום קווי ביוב", rating: 4.2, raters: 18, hours: "24/7", busy_minutes: 0, track: arrangement, full_price: null}
+- {id: p05, name: הדס לדוגמה, districts: [הצפון], specialties: [fixture_repair, water_heater], skills: "דודי שמש וחשמל", rating: 4.7, raters: 22, hours: "08:00-17:00", busy_minutes: 60, track: arrangement, full_price: null}
+- {id: p06, name: ויקטור לדוגמה, districts: [הצפון], specialties: [leak_detection], skills: "גז סמן ומצלמה תרמית", rating: 4.4, raters: 12, hours: "08:00-16:00", busy_minutes: 1500, track: arrangement, full_price: null}
+- {id: p07, name: זיו לדוגמה, districts: [תל אביב], specialties: [fixture_repair, drain_clearing], skills: "כלים סניטריים וסתימות", rating: 4.5, raters: 57, hours: "24/7", busy_minutes: 45, track: arrangement, full_price: null}
+- {id: p08, name: חגית לדוגמה, districts: [תל אביב, המרכז], specialties: [leak_detection], skills: "מצלמה תרמית, כולל דוח ממצאים", rating: 4.9, raters: 74, hours: "07:00-20:00", busy_minutes: 120, track: arrangement, full_price: null}
+- {id: p09, name: טל לדוגמה, districts: [תל אביב], specialties: [pipe_repair, water_heater], skills: "החלפת קווי מים בלי שבירה", rating: 4.3, raters: 33, hours: "08:00-18:00", busy_minutes: 0, track: arrangement, full_price: null}
+- {id: p10, name: יעל לדוגמה, districts: [המרכז], specialties: [fixture_repair], skills: "ברזים, מקלחונים ואסלות", rating: 4.6, raters: 48, hours: "08:00-17:00", busy_minutes: 0, track: arrangement, full_price: null}
+- {id: p11, name: כרמי לדוגמה, districts: [המרכז], specialties: [pipe_repair, drain_clearing], skills: "תיקון פיצוצים בצנרת", rating: 4.7, raters: 39, hours: "24/7", busy_minutes: 0, track: arrangement, full_price: null}
+- {id: p12, name: לירון לדוגמה, districts: [המרכז, ירושלים], specialties: [water_heater], skills: "החלפת גופי חימום ודודים", rating: 4.8, raters: 51, hours: "08:00-18:00", busy_minutes: 240, track: arrangement, full_price: null}
+- {id: p13, name: מיכל לדוגמה, districts: [ירושלים], specialties: [leak_detection, fixture_repair], skills: "מד לחות ומצלמה תרמית", rating: 4.5, raters: 27, hours: "08:00-17:00", busy_minutes: 0, track: arrangement, full_price: null}
+- {id: p14, name: נדב לדוגמה, districts: [ירושלים], specialties: [drain_clearing, pipe_repair], skills: "ביוב, סתימות וצנרת ישנה", rating: 4.1, raters: 16, hours: "24/7", busy_minutes: 90, track: arrangement, full_price: null}
+- {id: p15, name: סיגל לדוגמה, districts: [הדרום], specialties: [fixture_repair, water_heater], skills: "אסלות, ברזים ודודים", rating: 4.6, raters: 35, hours: "08:00-17:00", busy_minutes: 0, track: arrangement, full_price: null}
+- {id: p16, name: עידו לדוגמה, districts: [הדרום], specialties: [leak_detection], skills: "מצלמה תרמית ובדיקת לחץ", rating: 4.7, raters: 20, hours: "08:00-16:00", busy_minutes: 1500, track: arrangement, full_price: null}
+- {id: p17, name: פנינה לדוגמה, districts: [הדרום], specialties: [drain_clearing, pipe_repair], skills: "פתיחת סתימות ותיקון פיצוצים", rating: 4.4, raters: 24, hours: "24/7", busy_minutes: 0, track: arrangement, full_price: null}
+- {id: p18, name: צבי לדוגמה, districts: [יהודה ושומרון], specialties: [fixture_repair, pipe_repair], skills: "תיקונים כלליים בצנרת גלויה", rating: 4.3, raters: 14, hours: "08:00-17:00", busy_minutes: 0, track: arrangement, full_price: null}
+- {id: p19, name: קרן לדוגמה, districts: [יהודה ושומרון, ירושלים], specialties: [leak_detection], skills: "מצלמה תרמית", rating: 4.6, raters: 19, hours: "08:00-18:00", busy_minutes: 300, track: arrangement, full_price: null}
+- {id: p20, name: רז לדוגמה, districts: [יהודה ושומרון], specialties: [water_heater, drain_clearing], skills: "דודים וסתימות", rating: 4.0, raters: 9, hours: "24/7", busy_minutes: 0, track: arrangement, full_price: null}
+- {id: p21, name: עדי לדוגמה, districts: [חיפה, הצפון], specialties: [leak_detection], skills: "מצלמה תרמית וגז סמן", rating: 4.8, raters: 52, hours: "24/7", busy_minutes: 0, track: private, full_price: 650}
+- {id: p22, name: מורן לדוגמה, districts: [תל אביב, המרכז], specialties: [leak_detection], skills: "מצלמה תרמית, כולל דוח ממצאים", rating: 4.7, raters: 88, hours: "24/7", busy_minutes: 0, track: private, full_price: 720}
+- {id: p23, name: נועם לדוגמה, districts: [הדרום], specialties: [leak_detection, pipe_repair], skills: "איתור נזילות ותיקון צנרת", rating: 4.6, raters: 31, hours: "24/7", busy_minutes: 0, track: private, full_price: 680}
+- {id: p24, name: שירה לדוגמה, districts: [חיפה, הצפון, תל אביב], specialties: [fixture_repair, water_heater], skills: "אסלות, ברזים ודודים", rating: 4.5, raters: 44, hours: "24/7", busy_minutes: 0, track: private, full_price: 450}
+- {id: p25, name: איתמר לדוגמה, districts: [המרכז, ירושלים, תל אביב], specialties: [drain_clearing, pipe_repair], skills: "ביוב ופיצוצים", rating: 4.4, raters: 37, hours: "24/7", busy_minutes: 0, track: private, full_price: 600}
+- {id: p26, name: אורי לדוגמה, districts: [הדרום, ירושלים], specialties: [fixture_repair, water_heater], skills: "כלים סניטריים ודודים", rating: 4.3, raters: 26, hours: "24/7", busy_minutes: 0, track: private, full_price: 500}
+- {id: p27, name: שקד לדוגמה, districts: [הדרום, ירושלים], specialties: [leak_detection, pipe_repair], skills: "מצלמה תרמית ובדיקת לחץ", rating: 4.5, raters: 40, hours: "24/7", busy_minutes: 240, track: partial, full_price: 700}
+- {id: p28, name: עומר לדוגמה, districts: [הדרום, ירושלים, המרכז], specialties: [fixture_repair, water_heater, drain_clearing], skills: "אסלות, דודים וסתימות", rating: 4.4, raters: 28, hours: "24/7", busy_minutes: 0, track: partial, full_price: 500}
+- {id: p29, name: דפנה לדוגמה, districts: [חיפה, הצפון, תל אביב], specialties: [leak_detection, water_heater], skills: "איתור נזילות ודודים", rating: 4.6, raters: 33, hours: "24/7", busy_minutes: 0, track: partial, full_price: 600}
