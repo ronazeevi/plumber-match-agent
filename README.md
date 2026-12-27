@@ -39,6 +39,8 @@ flowchart TD
 
 חלק 5, הפריסה, לא כלול.
 
+**לוח המשימות:** [Plumber Match Agent ב-GitHub Projects](https://github.com/users/ronazeevi/projects/2/views/2)
+
 **מצב נוכחי:** הבדיקות עוברות עם מודל מדומה. האפליקציה וההערכה עוד לא רצו מול המודל האמיתי, ולכן `history.csv` ריק.
 
 ## התקנה והרצה
